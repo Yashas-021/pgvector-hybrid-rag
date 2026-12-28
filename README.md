@@ -2,7 +2,7 @@
 
 A production-grade **Retrieval-Augmented Generation (RAG) & Hybrid Search Engine** built directly on **PostgreSQL** using `pgvector` and native Full-Text Search (`tsvector`). Instead of maintaining a separate vector database, this project combines exact keyword matching and semantic vector similarity inside a single SQL query ranked via **Reciprocal Rank Fusion (RRF)**.
 
-🔗 **Live Interactive Demo:** _(Add your Streamlit Cloud URL here after deployment)_
+🔗 **Live Interactive Demo:** [Launch PostgreSQL Hybrid Search & RAG Engine](https://pgvector-hybrid-rag-6rf3btltpekbta9maudqhs.streamlit.app/)
 
 ---
 
@@ -23,7 +23,7 @@ A production-grade **Retrieval-Augmented Generation (RAG) & Hybrid Search Engine
 
 - **Database:** PostgreSQL (Serverless on Neon) + `pgvector`
 - **Embeddings:** `BAAI/bge-small-en-v1.5` (384 dimensions via `fastembed`)
-- **LLM Synthesis:** Groq API (`llama-3.1-8b-instant`) for grounded, cited RAG responses
+- **LLM Synthesis:** Groq API (`llama-3.3-70b-versatile`) for grounded, cited RAG responses
 - **Frontend & Telemetry:** Python, Streamlit, `psycopg2`, Pandas
 
 ---
