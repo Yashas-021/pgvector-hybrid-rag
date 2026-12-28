@@ -1,0 +1,8 @@
+venv/
+.env
+.env.local
+__pycache__/
+.neon
+INTERVIEW_REVISION_GUIDE.md
+image.png
+benchmark
