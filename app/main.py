@@ -26,6 +26,12 @@ st.set_page_config(
     layout="wide",
 )
 
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+
+
 # Ensure sample documents exist if database is empty
 seed_sample_data()
 
