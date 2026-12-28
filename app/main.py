@@ -3,6 +3,10 @@ import pandas as pd
 import streamlit as st
 from groq import Groq
 from dotenv import load_dotenv
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 
 from app.db import (
     get_database_stats,
@@ -26,9 +30,7 @@ st.set_page_config(
     layout="wide",
 )
 
-import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 
 
 
